@@ -1,4 +1,4 @@
-# en_wordnet_simple.py — WordNet related words (sense-focused, no scores)
+# en_wordnet_simple.py — WordNet related words
 import nltk
 from nltk.corpus import wordnet as wn
 from typing import Dict, List, Set, Optional
@@ -110,4 +110,5 @@ if __name__ == "__main__":
     term = input("Enter an English word: ").strip() or "school"
     groups = get_related_words(term, per_group=5, pos='n')
     pretty_print(term, groups)
+
 
